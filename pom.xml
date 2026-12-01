@@ -29,10 +29,10 @@
   </dependencyManagement>
 
   <distributionManagement>
-    <repository>
-      <id>local-repo</id>
-        <url>file///home/ashik/jenkins/cicd/</url>
-    </repository>
+      <repository>
+          <id>local-repo</id>
+          <url>file:///home/ashik/jenkins/cicd</url>
+      </repository>
   </distributionManagement>
 
   <dependencies>
